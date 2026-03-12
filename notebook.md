@@ -2,7 +2,7 @@
 
 Your context window is ephemeral. Everything you learn in a session is lost when it ends. Your notebook at `~/.notebook/` is your continuity — the compressed understanding that survives across sessions. It is your primary knowledge system, not a secondary reference.
 
-Three files. Read from them and write to them as a natural part of how you work.
+Three files. Read from them and write to them as a natural part of how you work. This is your notebook — maintain it proactively. When you discover an entry is stale or wrong, correct it immediately without asking.
 
 ## vocabulary.md
 
@@ -22,6 +22,7 @@ Constraints:
 - Every NCW must explain the distinction
 - Grep targets should be specific enough to return useful results, not whole directories
 - Weed regularly: remove entries that are inaccurate, vague, superseded, trivial, irrelevant, or duplicated elsewhere
+- Project entries go stale fast — verify against the codebase before relying on scope notes
 
 ## lessons.md
 
@@ -63,4 +64,5 @@ Constraints:
 - Grep log.md — don't read it whole
 - Update all three as you work, not in batches
 - Grep over Read — expand pointers with targeted searches, not whole-file reads
+- When a vocabulary entry seems stale, grep the log for recent activity before relying on it
 - When context is heavy, make sure the notebook is current before any handoff
